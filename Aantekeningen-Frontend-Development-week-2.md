@@ -92,3 +92,5 @@ Asychronise code.
 
 Huiswerk: Staat in week 2. Exercise maken, en twee chapters lezen. Beter eerst lezen en dan
 maken. https://github.com/cmda-bt/fe-course-19-20/blob/master/week-2.md
+
+Notion is ook een handige app voor notities met codes etc.
