@@ -7,8 +7,11 @@
 * Parship
 * Happn
 
+
+
+
+
 ## Tinder
-**Karaktertrekken:**
 User intentions:
 * looking for a date
 * looking for a long-term serious relationship
@@ -33,14 +36,52 @@ Playful user interactions:
 * liking
 
 
+
+
 ## Lexa
-**Karaktertrekken:**
+
 User intentions:
+* looking for a date
+* looking for a long-term serious relationship
+* looking for new potential users
+
+User search:
+* man looking for woman
+* man looking for man
+* woman looking for man
+* woman looking for woman
+
+User actions:
+* registering
+* fill profile
+* searching
+* upgrade account (get extras)
+* sending messages
+* receiving messages
+* chatting
+
+Playful user interactions:
+* liking
+
+
+
+
 
 ## Parship
-**Karaktertrekken:**
+Datingssite voor hogeropgeleiden.
+
 User intentions:
+* looking for a date
+* looking for a long-term serious relationship
+* looking for new potential users
+
+User search:
+* man looking for woman
+* man looking for man
+* woman looking for man
+* woman looking for woman
+
 
 ## Happn
-**Karaktertrekken:**
+
 User intentions:
