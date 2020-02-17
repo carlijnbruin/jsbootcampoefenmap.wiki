@@ -34,6 +34,10 @@ Laatste stukje code geld altijd boven die daarboven.
 
 **Om alle mapjes in te zien op macbook: shift command H.**
 
+## Global and local scopes.
+Global scopes zijn bv. buiten de functions en kan je overal in je codes gebruiken.
+Local scopes zijn bv. var in je functions, die je alleen in die functie kan gebruiken, niet ergens anders in je script.
+
 
 
 
