@@ -34,10 +34,35 @@ Laatste stukje code geld altijd boven die daarboven.
 
 **Om alle mapjes in te zien op macbook: shift command H.**
 
-## Global and local scopes.
+## Global and local scopes
 Global scopes zijn bv. buiten de functions en kan je overal in je codes gebruiken.
 Local scopes zijn bv. var in je functions, die je alleen in die functie kan gebruiken, niet ergens anders in je script.
 
+Als je beide gebruikt in je function, dan gaat de local scope voor.
+.push is om een item ergens aan vast te plakken aan t einde.
+.pop is om het laatste item te verwijderen.
+.shift is om een item naar de eerste in de lijn te sturen.
 
+10 == 10 (true)
+10 == '10' (true)
+
+10 === 10 (true)
+10 === '10' (false)
+
+typeof 3 (uitkomst=number)
+typeof '3' (uitkomst=string)
+
+1 !=  2     // true
+1 != "1"    // false
+1 != '1'    // false
+1 != true   // false
+0 != false  // false
+
+
+**greater than or equal to**
+6   >=  6   // true
+7   >= '3'  // true
+2   >=  3   // false
+'7' >=  9   // false
 
 
